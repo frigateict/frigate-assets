@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frigate Asset Record</title>
+<meta name="description" content="Frigate Energy Services asset record. Scan the QR label on any Frigate asset to view its record.">
+<meta name="theme-color" content="#3A7BD5">
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#3A7BD5; --blue-d:#2A63B3; --blue-50:#EEF4FC; --blue-100:#DCE8F8;
+  --ink:#0E1116; --ink-2:#2B3038; --muted:#667085; --line:#E4E8EE; --bg:#F4F6F9; --card:#fff;
+  --orange:#E8562A; --orange-50:#FDEEE8;
+  --green:#12805C; --green-50:#E7F6EF; --amber:#B25E09; --amber-50:#FEF3E2; --red:#C4320A; --red-50:#FDECE7; --grey-50:#F0F2F5;
+  --r:18px; --shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px -6px rgba(16,24,40,.10);
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45;min-height:100vh;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+/* top bar */
+.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;height:64px}
+.top img{height:34px;width:auto;display:block}
+.top .tag{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;padding-left:12px;border-left:1px solid var(--line);white-space:nowrap}
+.top .sp{flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;padding:0 16px;border-radius:12px;font-weight:700;font-size:14px;transition:transform .12s,background .15s,box-shadow .15s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-primary{background:var(--orange);color:#fff;box-shadow:0 6px 16px -6px rgba(232,86,42,.6)}
+.btn-primary:hover{background:#D44A20}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.btn-ghost:hover{background:var(--grey-50)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue-d)}
+.icon-btn{width:42px;padding:0}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#0E1116 0%,#16202F 55%,#1D3558 100%);color:#fff}
+.hero:before{content:"";position:absolute;inset:auto -120px -160px auto;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(58,123,213,.55),transparent 65%)}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,var(--blue) 0 70%,var(--orange) 70% 100%)}
+.hero .wrap{position:relative;padding-top:28px;padding-bottom:30px}
+.eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9FB6D8}
+.aid{font-family:var(--mono);font-size:clamp(22px,4.6vw,34px);font-weight:600;letter-spacing:.02em;margin:10px 0 4px;word-break:break-all}
+.model{font-size:clamp(16px,2.6vw,20px);color:#D5DEEA;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:999px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);font-size:13px;font-weight:600;color:#E9EEF5}
+.chip svg{width:14px;height:14px;opacity:.8}
+.pill{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 12px;border-radius:999px;font-size:13px;font-weight:700}
+.pill:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.s-ok{background:var(--green-50);color:var(--green)} .s-warn{background:var(--amber-50);color:var(--amber)} .s-bad{background:var(--red-50);color:var(--red)} .s-off{background:var(--grey-50);color:#475467}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.kpi{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px 14px;min-width:0}
+.kpi b{display:block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#9FB6D8}
+.kpi span{display:block;margin-top:4px;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* layout */
+.main{padding:22px 0 120px}
+.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.seg{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px}
+.seg button{height:34px;padding:0 14px;border-radius:9px;font-size:13px;font-weight:700;color:var(--muted)}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.bar .sp{flex:1}
+.note{font-size:13px;color:var(--muted)}
+/* stepper */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.step{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px;text-align:left;min-width:0;transition:border-color .15s,box-shadow .15s}
+.step .n{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;background:var(--grey-50);color:var(--muted)}
+.step .t,.step .s{display:block}
+.step .t{font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.step .s{font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.step.done .n{background:var(--blue-100);color:var(--blue-d)}
+.step.on{border-color:var(--blue);box-shadow:0 0 0 3px rgba(58,123,213,.15)}
+.step.on .n{background:var(--blue);color:#fff}
+.progress{height:4px;border-radius:4px;background:var(--line);overflow:hidden;margin:-6px 0 18px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--orange));transition:width .35s ease}
+/* panels */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;margin-bottom:16px}
+.panel-h{display:flex;align-items:center;gap:12px;padding:18px 20px;border-bottom:1px solid var(--line)}
+.panel-h .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--blue-50);color:var(--blue)}
+.panel-h .ic svg{width:20px;height:20px}
+.panel-h h2{font-size:17px;font-weight:800;letter-spacing:-.01em}
+.panel-h p{font-size:13px;color:var(--muted)}
+.panel-h .k{margin-left:auto;font-size:12px;font-weight:700;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.f{padding:14px 20px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);min-width:0}
+.f label{display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.f div{font-size:15px;font-weight:600;color:var(--ink);word-wrap:break-word}
+.f div.empty{color:#A0A8B4;font-weight:500}
+.f div.mono{font-family:var(--mono);font-size:14px}
+.f.calc{background:#FAFBFD}
+.f.calc label:after{content:"auto";margin-left:6px;padding:1px 6px;border-radius:6px;background:var(--blue-50);color:var(--blue);font-size:10px;letter-spacing:.04em}
+.f.wide{grid-column:1/-1}
+.grid .f:nth-child(3n){border-right:0}
+.grid .f.wide{border-right:0}
+.pane{display:none;animation:in .28s ease}
+.pane.show{display:block}
+.full .pane{display:block;animation:none}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+/* repairs */
+.tl{padding:8px 20px 18px}
+.tl-i{position:relative;display:grid;grid-template-columns:28px 1fr auto;gap:12px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.tl-i:last-child{border-bottom:0}
+.tl-i .dot{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;background:var(--orange-50);color:var(--orange)}
+.tl-i.none .dot{background:var(--grey-50);color:#A0A8B4}
+.tl-i h4{font-size:14px;font-weight:700}
+.tl-i p{font-size:13.5px;color:var(--ink-2)}
+.tl-i .c{font-weight:800;font-size:14px;text-align:right}
+.tl-i.none p,.tl-i.none .c{color:#A0A8B4}
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:16px 20px;background:#FAFBFD;border-top:1px solid var(--line)}
+.sum div b{display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.sum div span{font-size:16px;font-weight:800}
+/* records */
+.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:18px 20px}
+.lnk{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--line);border-radius:14px;text-decoration:none;transition:border-color .15s,background .15s}
+.lnk:hover{border-color:var(--blue);background:var(--blue-50)}
+.lnk .ic{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;flex:none;color:#fff}
+.lnk b{display:block;font-size:14px}
+.lnk small{display:block;font-size:12px;color:var(--muted)}
+.qrbox{display:flex;align-items:center;gap:18px;padding:0 20px 20px}
+.qrbox .qr{width:132px;height:132px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:14px;flex:none}
+.qrbox .qr img,.qrbox .qr canvas{width:100%!important;height:100%!important}
+.qrbox p{font-size:13.5px;color:var(--ink-2)}
+.qrbox code{font-family:var(--mono);font-size:12px;color:var(--muted);word-break:break-all}
+/* nav */
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:25;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:12px 0 calc(12px + env(safe-area-inset-bottom))}
+.nav .wrap{display:flex;align-items:center;gap:12px}
+.nav .pos{flex:1;text-align:center;font-size:13px;font-weight:700;color:var(--muted)}
+.full ~ .nav{display:none}
+/* edit sheet */
+.scrim{position:fixed;inset:0;z-index:50;background:rgba(14,17,22,.5);display:none;align-items:flex-end;justify-content:center}
+.scrim.open{display:flex;animation:fade .2s}
+@keyframes fade{from{opacity:0}}
+.sheet{width:100%;max-width:520px;background:#fff;border-radius:22px 22px 0 0;padding:22px 20px calc(22px + env(safe-area-inset-bottom));animation:up .25s ease}
+@keyframes up{from{transform:translateY(30px)}}
+.sheet h3{font-size:19px;font-weight:800}
+.sheet>p{font-size:14px;color:var(--muted);margin:6px 0 16px}
+.opt{display:flex;align-items:center;gap:14px;width:100%;padding:14px;border:1px solid var(--line);border-radius:14px;text-decoration:none;margin-bottom:10px;transition:border-color .15s,background .15s}
+.opt:hover{border-color:var(--blue);background:var(--blue-50)}
+.opt .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:#fff;flex:none}
+.opt b{display:block;font-size:15px}
+.opt small{display:block;font-size:12.5px;color:var(--muted)}
+.lock{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;color:var(--ink-2);background:var(--blue-50);border-radius:12px;padding:12px;margin-top:6px}
+.lock svg{width:16px;height:16px;flex:none;color:var(--blue);margin-top:1px}
+/* directory */
+.dir-h{padding:30px 0 8px}
+.dir-h h1{font-size:clamp(24px,4vw,34px);font-weight:800;letter-spacing:-.02em}
+.dir-h p{color:#D5DEEA;margin-top:6px}
+.search{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:0 14px;height:52px;margin-top:18px;box-shadow:0 8px 24px -8px rgba(0,0,0,.4)}
+.search svg{width:20px;height:20px;color:var(--muted)}
+.search input{flex:1;border:0;outline:0;font:inherit;font-size:16px;background:transparent;color:var(--ink);min-width:0}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.filters button{flex:none;height:34px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:13px;font-weight:700;color:var(--ink-2)}
+.filters button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.card{display:block;min-width:0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;transition:transform .15s,box-shadow .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--blue-100)}
+.card .id{font-family:var(--mono);font-size:13px;font-weight:600;color:var(--blue-d)}
+.card h3{font-size:15px;font-weight:700;margin:6px 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card p{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.card .row small{font-size:12px;color:var(--muted);font-weight:600}
+.count{font-size:13px;color:var(--muted);font-weight:600;margin-top:14px}
+.foot{text-align:center;font-size:12px;color:var(--muted);padding:28px 16px}
+.foot b{color:var(--ink-2)}
+.notfound{max-width:520px;margin:60px auto;text-align:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px 24px}
+.notfound h2{font-size:20px;margin-bottom:6px}
+.notfound p{color:var(--muted);margin-bottom:18px}
+/* responsive */
+@media (max-width:900px){
+  .steps .s{display:none}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid .f:nth-child(3n){border-right:1px solid var(--line)}
+  .grid .f:nth-child(2n){border-right:0}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .links{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .top .tag{display:none}
+  .top img{height:30px}
+  .btn-label{display:none}
+  .btn.edit{padding:0 14px}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{display:flex;gap:6px}
+  .step{flex:1;justify-content:center;padding:8px}
+  .step .tx{display:none}
+  .step.on{flex:3;justify-content:flex-start}
+  .step.on .tx{display:block;min-width:0}
+  .grid{grid-template-columns:1fr}
+  .grid .f{border-right:0!important}
+  .panel-h{padding:16px}
+  .f{padding:12px 16px}
+  .sum{grid-template-columns:1fr 1fr 1fr;padding:14px 16px}
+  .sum div span{font-size:14px}
+  .tl{padding:4px 16px 14px}
+  .links{padding:16px}
+  .qrbox{flex-direction:column;align-items:flex-start;padding:0 16px 16px}
+  .cards{grid-template-columns:1fr}
+  .bar .note{display:none}
+}
+@media print{
+  .top .sp~*,.bar,.steps,.progress,.nav,.scrim{display:none!important}
+  .pane{display:block!important}
+  body{background:#fff}
+  .panel{box-shadow:none;break-inside:avoid}
+  .hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="?" aria-label="All assets"><img src="data:image/png;base64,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" alt="Frigate"></a>
+  <span class="tag">Asset Record</span>
+  <span class="sp"></span>
+  <span id="topActions"></span>
+</div></header>
+<div id="app"></div>
+<div class="foot"><b>Frigate Energy Services</b> · ICT Department · Asset Register<br><span id="stamp"></span></div>
+
+<script>
+/* ===== Settings: edit these links if the app or list ever moves ===== */
+const CONFIG = {
+  powerApp: "https://apps.powerapps.com/play/e/default-8f062521-0d31-4fc7-a984-1a9c80785f8a/a/846568bc-f4bd-478a-833f-bffaf83f1d93?tenantId=8f062521-0d31-4fc7-a984-1a9c80785f8a&ID=",
+  spView:   "https://frigategroup.sharepoint.com/sites/FRIGATEGROUP/Lists/Frigate%20Asset%20Register/DispForm.aspx?ID=",
+  spEdit:   "https://frigategroup.sharepoint.com/sites/FRIGATEGROUP/Lists/Frigate%20Asset%20Register/EditForm.aspx?ID=",
+  dataAsOf: "2026-11-30"
+};
+const ASSETS = [{"SharePoint ID":1,"Asset ID":"FUES-GRA-HRA-0001","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP Laptop 15","Serial Number":"5CD4254480","Location":"GRA","Location Code":"GRA","Department":"HR/Admin","Dept Code":"HRA","Asset Number":1,"Assigned To":"Ijeoma Iroanya","Status":"Functional","Useful Life Years":4},{"SharePoint ID":2,"Asset ID":"FUES-GRA-INC-0002","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 250 G10","Serial Number":"1H842522CB","Location":"GRA","Location Code":"GRA","Department":"Internal Control","Dept Code":"INC","Asset Number":2,"Assigned To":"Ishaku Umar","Status":"Functional","Useful Life Years":4},{"SharePoint ID":3,"Asset ID":"FUES-GRA-HRA-0003","Asset Category":"Computer","Device Type":"Desktop","Brand":"HP","Model Description":"HP 500B MT","Serial Number":"TRF124501B","Location":"GRA","Location Code":"GRA","Department":"HR/Admin","Dept Code":"HRA","Asset Number":3,"Assigned To":"Staff","User Role":"Admin","Status":"Functional","Useful Life Years":4},{"SharePoint ID":4,"Asset ID":"FUES-GRA-HRA-0004","Asset Category":"Computer","Device Type":"Desktop","Brand":"HP","Model Description":"HP 600B Microtower","Serial Number":"TRF31206DR","Location":"GRA","Location Code":"GRA","Department":"HR/Admin","Dept Code":"HRA","Asset Number":4,"Assigned To":"James Iyamba","User Role":"Admin","Status":"Functional","Useful Life Years":4},{"SharePoint ID":5,"Asset ID":"FUES-GRA-ACC-0005","Asset Category":"Computer","Device Type":"Desktop","Brand":"Dell","Model Description":"Dell OptiPlex 3050 Micro","Serial Number":"D1RM9R2","Location":"GRA","Location Code":"GRA","Department":"Accounts","Dept Code":"ACC","Asset Number":5,"Assigned To":"Theobald Imianvan","Status":"Functional","Useful Life Years":4},{"SharePoint ID":6,"Asset ID":"FUES-GRA-ACC-0006","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP EliteBook","Serial Number":"R90V3WWT","Location":"GRA","Location Code":"GRA","Department":"Accounts","Dept Code":"ACC","Asset Number":6,"Assigned To":"Ayo Fasanya","Status":"Functional","Useful Life Years":4},{"SharePoint ID":7,"Asset ID":"FUES-GRA-ACC-0007","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP Pavilion 15","Serial Number":"5CD142D1G1","Location":"GRA","Location Code":"GRA","Department":"Accounts","Dept Code":"ACC","Asset Number":7,"Assigned To":"Temitope Adeyanju","Status":"Functional","Useful Life Years":4,"Notes":"CND915241R ( I saw this in the ICT Register that was handed over to me, but it doesn\u2019t match the actual Laptop in Physical"},{"SharePoint ID":8,"Asset ID":"FUES-GRA-INC-0008","Asset Category":"Computer","Device Type":"Desktop","Brand":"HP","Model Description":"HP 290 G4 Microtower","Serial Number":"4CE143D7MT","Location":"GRA","Location Code":"GRA","Department":"Internal Control","Dept Code":"INC","Asset Number":8,"Assigned To":"Mary Lordman","Status":"Functional","Useful Life Years":4,"Assignment History":"The desktop has been reassgined to Bright Amadi Base 2 on the 22/10/2026"},{"SharePoint ID":9,"Asset ID":"FUES-GRA-ACC-0009","Asset Category":"Computer","Device Type":"Desktop","Brand":"Dell","Model Description":"Dell OptiPlex 3050 Micro","Serial Number":"9BM4GQ2","Location":"GRA","Location Code":"GRA","Department":"Accounts","Dept Code":"ACC","Asset Number":9,"Assigned To":"Anslem Uche","Status":"Functional","Useful Life Years":4},{"SharePoint ID":10,"Asset ID":"FUES-GRA-ACC-0010","Asset Category":"Computer","Device Type":"Desktop","Brand":"Dell","Model Description":"Dell OptiPlex 3050 Micro","Serial Number":"5T4P9R2","Location":"GRA","Location Code":"GRA","Department":"Accounts","Dept Code":"ACC","Asset Number":10,"Assigned To":"Eunice Leka","Status":"Functional","Useful Life Years":4},{"SharePoint ID":11,"Asset ID":"FUES-GRA-SBD-0011","Asset Category":"Computer","Device Type":"Desktop","Brand":"HP","Model Description":"HP 290 G4 Microtower","Serial Number":"4CE1113V72","Location":"GRA","Location Code":"GRA","Department":"Sales/Business Development","Dept Code":"SBD","Asset Number":11,"Assigned To":"Ifeanyichukwu Eneh","Status":"Functional","Useful Life Years":4},{"SharePoint ID":12,"Asset ID":"FUES-GRA-SBD-0012","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 240 G9 Notebook PC","Serial Number":"CND3461C8V","Location":"GRA","Location Code":"GRA","Department":"Sales/Business Development","Dept Code":"SBD","Asset Number":12,"Assigned To":"Ifeanyichukwu Eneh","Status":"Functional","Useful Life Years":4},{"SharePoint ID":13,"Asset ID":"FUES-GRA-OPR-0013","Asset Category":"Computer","Device Type":"Desktop","Brand":"Dell","Model Description":"Dell OptiPlex 3050 Micro","Serial Number":"2YBP9R2","Location":"GRA","Location Code":"GRA","Department":"Operations","Dept Code":"OPR","Asset Number":13,"Assigned To":"Sifon Godwin Ekereuke","Status":"Functional","Useful Life Years":4},{"SharePoint ID":14,"Asset ID":"FUES-GRA-OPR-0014","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP ProBook 450 G4","Serial Number":"5CD747G8BV","Location":"GRA","Location Code":"GRA","Department":"Operations","Dept Code":"OPR","Asset Number":14,"Assigned To":"Mordecai Ewoh","Status":"Functional","Useful Life Years":4},{"SharePoint ID":15,"Asset ID":"FUES-GRA-OPR-0015","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 15-dw1000 (dw1194nia)","Serial Number":"CND13254ZC","Location":"GRA","Location Code":"GRA","Department":"Operations","Dept Code":"OPR","Asset Number":15,"Assigned To":"Elizabeth Ewebe","Status":"Functional","Useful Life Years":4},{"SharePoint ID":16,"Asset ID":"FUES-GRA-PRO-0016","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP Laptop","Location":"GRA","Location Code":"GRA","Department":"Procurement","Dept Code":"PRO","Asset Number":16,"Assigned To":"Chidinma Ezechuckwu","User Role":"Procurement Lead","Status":"Functional","Useful Life Years":4},{"SharePoint ID":17,"Asset ID":"FUES-GRA-PRO-0017","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 250 G10","Serial Number":"1H8425225T","Location":"GRA","Location Code":"GRA","Department":"Procurement","Dept Code":"PRO","Asset Number":17,"Assigned To":"Shulammite Sunday Eze","Status":"Functional","Useful Life Years":4},{"SharePoint ID":18,"Asset ID":"FUES-GRA-ACC-0018","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"Hp Laptop 15 - fd0xxx, 12GB Ram, 512SSD, Backlit, Core i5","Serial Number":"5CD5370JFJ","Location":"GRA","Location Code":"GRA","Department":"Accounts","Dept Code":"ACC","Asset Number":18,"Assigned To":"Gerald Ojielo","User Role":"Reporting Accountant","Status":"Functional","Purchase Date":"2026-03-09","Useful Life Years":4,"Notes":"Brand New 9/03/2026"},{"SharePoint ID":19,"Asset ID":"FUES-GRA-OPR-0019","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"Hp Laptop 15 - fd0xxx, 12GB Ram, 512SSD, Backlit, Core i5","Serial Number":"5CD5370JGC","Location":"GRA","Location Code":"GRA","Department":"Operations","Dept Code":"OPR","Asset Number":19,"Assigned To":"Adedeji Agboola","User Role":"Head Of Operations","Status":"Functional","Purchase Date":"2026-03-09","Useful Life Years":4,"Notes":"Brand New 9/03/2026"},{"SharePoint ID":20,"Asset ID":"FUES-GRA-ICT-0020","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP EliteBook x360 1040 G5 Notebook PC","Serial Number":"5CG9343VH9","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":20,"Assigned To":"Julius Esiti","Status":"Functional","Useful Life Years":4},{"SharePoint ID":21,"Asset ID":"FUES-GRA-ICT-0021","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 14s","Serial Number":"5CD2473HJT","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":21,"Assigned To":"Isaac Eghuan","Status":"Functional","Useful Life Years":4,"Assignment History":"fautly 5/10/2026","Notes":"Currently been used by timothy Keka 19/06/2026"},{"SharePoint ID":22,"Asset ID":"FUES-GRA-ICT-0022","Asset Category":"Printer & Scanner","Device Type":"Scanner","Brand":"HP","Model Description":"HP ScanJet Pro 2500 F1","Serial Number":"CN961A10PZ","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":22,"Assigned To":"Shared - All Staff","Status":"Inactive","Useful Life Years":5},{"SharePoint ID":23,"Asset ID":"FUES-GRA-ACC-0023","Asset Category":"Printer & Scanner","Device Type":"Printer","Brand":"HP","Model Description":"HP LaserJet Pro 200 color Printer M251n","Serial Number":"CNF1C26925","Location":"GRA","Location Code":"GRA","Department":"Accounts","Dept Code":"ACC","Asset Number":23,"Assigned To":"Accounts team","User Role":"Receivable","Status":"Inactive","Useful Life Years":5},{"SharePoint ID":24,"Asset ID":"FUES-GRA-SBD-0024","Asset Category":"Printer & Scanner","Device Type":"Printer","Brand":"HP","Model Description":"HP LaserJet P1102","Location":"GRA","Location Code":"GRA","Department":"Sales/Business Development","Dept Code":"SBD","Asset Number":24,"Assigned To":"Uduak Rota","User Role":"Sales","Status":"Inactive","Useful Life Years":5},{"SharePoint ID":25,"Asset ID":"FUES-GRA-OPR-0025","Asset Category":"Printer & Scanner","Device Type":"Scanner","Brand":"Canon","Model Description":"Canon ScanJet","Serial Number":"KLGB33180","Location":"GRA","Location Code":"GRA","Department":"Operations","Dept Code":"OPR","Asset Number":25,"Assigned To":"Temitope Adeyanju","User Role":"Operations","Status":"Decommissioned","Useful Life Years":5},{"SharePoint ID":26,"Asset ID":"FUES-GRA-HRA-0026","Asset Category":"Printer & Scanner","Device Type":"Printer","Brand":"HP","Model Description":"HP LaserJet P1102w","Serial Number":"VNC3309399","Location":"GRA","Location Code":"GRA","Department":"HR/Admin","Dept Code":"HRA","Asset Number":26,"Assigned To":"Ijeoma Iroanya","User Role":"HR/Admin Manager","Status":"Functional","Useful Life Years":5},{"SharePoint ID":27,"Asset ID":"FUES-GRA-ICT-0027","Asset Category":"Printer & Scanner","Device Type":"Printer/Copier","Brand":"Canon","Model Description":"Canon Imagerunner 2520","Serial Number":"RML94417","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":27,"Assigned To":"Shared - All Staff","Status":"Functional","Useful Life Years":5},{"SharePoint ID":28,"Asset ID":"FUES-GRA-ICT-0028","Asset Category":"Printer & Scanner","Device Type":"Printer","Brand":"HP","Model Description":"HP LaserJet Pro M404dne","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":28,"Assigned To":"Shared - All Staff","Status":"Functional","Useful Life Years":5},{"SharePoint ID":29,"Asset ID":"FUES-GRA-ICT-0029","Asset Category":"Printer & Scanner","Device Type":"Printer","Brand":"HP","Model Description":"HP ScanJet Pro 2600 F1","Serial Number":"CN35CAP043 (20G05A)","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":29,"Assigned To":"Shared - All Staff","Status":"Functional","Useful Life Years":5},{"SharePoint ID":30,"Asset ID":"FUES-GRA-ICT-0030","Asset Category":"Network","Device Type":"Internet Router","Brand":"Huawei","Model Description":"Huawei B310-s","Serial Number":"NBH7S16621000309","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":30,"Assigned To":"Shared - Site","Status":"Functional","Useful Life Years":5},{"SharePoint ID":31,"Asset ID":"FUES-GRA-ICT-0031","Asset Category":"Network","Device Type":"Internet Router","Brand":"Huawei","Model Description":"Huawei CPE B593","Serial Number":"S277S14531017373","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":31,"Assigned To":"Shared - Site","Status":"Inactive","Useful Life Years":5},{"SharePoint ID":32,"Asset ID":"FUES-GRA-ICT-0032","Asset Category":"Network","Device Type":"Internet Router","Brand":"Huawei","Model Description":"Huawei B970","Serial Number":"ZJA6RB1140200928","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":32,"Assigned To":"Shared - Site","Status":"Inactive","Useful Life Years":5},{"SharePoint ID":33,"Asset ID":"FUES-GRA-ICT-0033","Asset Category":"Network","Device Type":"Network Router","Brand":"MikroTik","Model Description":"Mikrotik RB951G","Serial Number":"469A02E0DFE7/343","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":33,"Assigned To":"Shared - Site","Status":"Faulty","Useful Life Years":5},{"SharePoint ID":34,"Asset ID":"FUES-GRA-ICT-0034","Asset Category":"Network","Device Type":"Network Switch","Brand":"Cisco","Model Description":"Cisco SF300","Serial Number":"DNI203501BJ","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":34,"Assigned To":"Shared - Site","Status":"Functional","Useful Life Years":5},{"SharePoint ID":35,"Asset ID":"FUES-GRA-ICT-0035","Asset Category":"Network","Device Type":"Internet Router","Brand":"ZLT","Model Description":"ZLT S50","Serial Number":"S50862624052203415","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":35,"Assigned To":"Shared - Site","Status":"Functional","Useful Life Years":5},{"SharePoint ID":36,"Asset ID":"FUES-GRA-ICT-0036","Asset Category":"Network","Device Type":"Wireless Network Extender","Brand":"TP-Link","Model Description":"TP-LINK AC1200","Serial Number":"RE-305","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":36,"Assigned To":"Shared - Site","Status":"Functional","Useful Life Years":5},{"SharePoint ID":37,"Asset ID":"FUES-GRA-ICT-0037","Asset Category":"Network","Device Type":"Wireless Network Extender","Brand":"TP-Link","Model Description":"TP-LINK AC1750","Serial Number":"RE-650","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":37,"Assigned To":"Shared - Site","Status":"Functional","Useful Life Years":5},{"SharePoint ID":38,"Asset ID":"FUES-GRA-ICT-0038","Asset Category":"Network","Device Type":"Network Access Point","Brand":"MikroTik","Model Description":"Mikrotik L41G-2axD","Serial Number":"HEW094D0J1G/328","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":38,"Assigned To":"Shared - Site","Status":"Functional","Useful Life Years":5},{"SharePoint ID":39,"Asset ID":"FUES-GRA-ICT-0039","Asset Category":"Server & Storage","Device Type":"Network Storage (Backup)","Brand":"Western Digital","Model Description":"Western Digital NAS","Serial Number":"WCC4M0011967","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":39,"Assigned To":"Shared - Site","Status":"Functional","Useful Life Years":5},{"SharePoint ID":40,"Asset ID":"FUES-GRA-ICT-0040","Asset Category":"Server & Storage","Device Type":"Server","Brand":"HP","Model Description":"HP Proliant ML110 G7","Serial Number":"CZ221008LV","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":40,"Assigned To":"Shared - Site","Status":"Inactive","Useful Life Years":5},{"SharePoint ID":41,"Asset ID":"FUES-GRA-ICT-0041","Asset Category":"Telephony","Device Type":"PABX","Brand":"Panasonic","Model Description":"Panasonic KX-TA616","Serial Number":"KX-TA616BX","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":41,"Assigned To":"Shared - Site","Status":"Faulty","Useful Life Years":7},{"SharePoint ID":42,"Asset ID":"FUES-GRA-ICT-0042","Asset Category":"Biometric & Access","Device Type":"Time Attendance Device","Brand":"ZKTeco","Model Description":"ZKTeco K40 Pro","Location":"GRA","Location Code":"GRA","Department":"ICT","Dept Code":"ICT","Asset Number":42,"Assigned To":"Shared - Site","Status":"Functional","Useful Life Years":5},{"SharePoint ID":43,"Asset ID":"FUES-BS1-OPR-0043","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP Laptop 15s","Serial Number":"5CD2492WTT","Location":"Base 1","Location Code":"BS1","Department":"Operations","Dept Code":"OPR","Asset Number":43,"Assigned To":"Timothy Keka (Currently using it)","User Role":"Base 1","Status":"Functional","Useful Life Years":4,"Notes":"Faulty (Timothy returned it)"},{"SharePoint ID":44,"Asset ID":"FUES-BS1-OPR-0044","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP ProBook 450 G6","Serial Number":"5CD9125ZCQ","Location":"Base 1","Location Code":"BS1","Department":"Operations","Dept Code":"OPR","Asset Number":44,"Assigned To":"Stanley Ezeakabekwe","Status":"Functional","Useful Life Years":4},{"SharePoint ID":45,"Asset ID":"FUES-BS1-OPR-0045","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 15-dw1000","Serial Number":"CND12079MB","Location":"Base 1","Location Code":"BS1","Department":"Operations","Dept Code":"OPR","Asset Number":45,"Assigned To":"Darlington Okpokiri","Status":"Functional","Useful Life Years":4},{"SharePoint ID":46,"Asset ID":"FUES-BS1-OPR-0046","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 15","Serial Number":"CND8454YGP","Location":"Base 1","Location Code":"BS1","Department":"Operations","Dept Code":"OPR","Asset Number":46,"Assigned To":"Timothy Keka","Status":"Faulty","Useful Life Years":4,"Notes":"Faulty | Original status: FAULTY CHECK NO 11"},{"SharePoint ID":47,"Asset ID":"FUES-BS1-OPR-0047","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP Envy","Serial Number":"8CG9287M8P","Location":"Base 1","Location Code":"BS1","Department":"Operations","Dept Code":"OPR","Asset Number":47,"Assigned To":"Caleb Egbe Chukwusanim","Status":"Functional","Useful Life Years":4},{"SharePoint ID":48,"Asset ID":"FUES-BS1-OPR-0048","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP Notebook 15","Serial Number":"5CD935BLKL","Location":"Base 1","Location Code":"BS1","Department":"Operations","Dept Code":"OPR","Asset Number":48,"Assigned To":"Daniel Diidi","Status":"Functional","Useful Life Years":4},{"SharePoint ID":49,"Asset ID":"FUES-BS1-OPR-0049","Asset Category":"Printer & Scanner","Device Type":"Printer","Brand":"HP","Model Description":"HP DeskJet 2630 All-in-One","Serial Number":"CN88H69771","Location":"Base 1","Location Code":"BS1","Department":"Operations","Dept Code":"OPR","Asset Number":49,"Assigned To":"Stanley Ezeakabekwe","User Role":"Manager","Status":"Functional","Useful Life Years":5},{"SharePoint ID":50,"Asset ID":"FUES-BS1-ICT-0050","Asset Category":"Printer & Scanner","Device Type":"Printer/Scanner/Copier","Brand":"HP","Model Description":"HP Laser MFP 137fnw","Location":"Base 1","Location Code":"BS1","Department":"ICT","Dept Code":"ICT","Asset Number":50,"Assigned To":"Shared - All Staff","Status":"Functional","Useful Life Years":5},{"SharePoint ID":51,"Asset ID":"FUES-BS1-ICT-0051","Asset Category":"Network","Device Type":"Internet Router","Brand":"TP-Link","Model Description":"TP-LINK MR6400","Serial Number":"TP988EA5PQ28YNAFAMZ","Location":"Base 1","Location Code":"BS1","Department":"ICT","Dept Code":"ICT","Asset Number":51,"Assigned To":"Shared - Site","Status":"Functional","Useful Life Years":5},{"SharePoint ID":52,"Asset ID":"FUES-BS1-ICT-0052","Asset Category":"Network","Device Type":"Router Device","Brand":"MTN","Model Description":"MTN Fly X","Serial Number":"PT10262904459","Location":"Base 1","Site or Area":"Internet","Location Code":"BS1","Department":"ICT","Dept Code":"ICT","Asset Number":52,"Assigned To":"Shared - Site","Status":"Functional","Purchase Date":"2026-11-13","Useful Life Years":5,"Notes":"ODU IMEI 866029073064521; ODU MAC 34BA9AF286D8; IDU SN DPDPCAF30026; SIM serial 89234010006354275665"},{"SharePoint ID":53,"Asset ID":"FUES-BS1-ICT-0053","Asset Category":"Biometric & Access","Device Type":"Time Attendance Device","Brand":"ZKTeco","Model Description":"ZKTeco K40 Pro","Location":"Base 1","Location Code":"BS1","Department":"ICT","Dept Code":"ICT","Asset Number":53,"Assigned To":"Shared - Site","Status":"Functional","Useful Life Years":5},{"SharePoint ID":54,"Asset ID":"FUES-BS2-FAC-0054","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP ProBook 450 G5","Serial Number":"5CD8342HF8","Location":"Base 2","Location Code":"BS2","Department":"Facility","Dept Code":"FAC","Asset Number":54,"Assigned To":"Vincent Egejuru","Status":"Functional","Useful Life Years":4},{"SharePoint ID":55,"Asset ID":"FUES-BS2-QSE-0055","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP Laptop 15","Serial Number":"1H85152LB1","Location":"Base 2","Location Code":"BS2","Department":"QHSE","Dept Code":"QSE","Asset Number":55,"Assigned To":"Akan Bassey (NEWLY PURCHASED)","Status":"Functional","Purchase Date":"2025-10-31","Useful Life Years":4,"Notes":"31st of October, Newly bought, 2025"},{"SharePoint ID":56,"Asset ID":"FUES-BS2-QSE-0056","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 250 G8","Serial Number":"CND1145N7X","Location":"Base 2","Location Code":"BS2","Department":"QHSE","Dept Code":"QSE","Asset Number":56,"Assigned To":"Laura Aluu","Status":"Functional","Useful Life Years":4},{"SharePoint ID":57,"Asset ID":"FUES-BS2-QSE-0057","Asset Category":"Computer","Device Type":"Desktop","Brand":"HP","Model Description":"HP 290 G1 Microtower","Serial Number":"4CE8103ZMJ","Location":"Base 2","Location Code":"BS2","Department":"QHSE","Dept Code":"QSE","Asset Number":57,"Assigned To":"Laura Aluu","Status":"Faulty","Useful Life Years":4,"Notes":"Original status: FAULTY CHECK NO 3 ABOVE"},{"SharePoint ID":58,"Asset ID":"FUES-BS2-QAC-0058","Asset Category":"Computer","Device Type":"Desktop","Brand":"HP","Model Description":"HP 280 Pro G2","Serial Number":"4CV6263JK3","Location":"Base 2","Location Code":"BS2","Department":"QA/QC","Dept Code":"QAC","Asset Number":58,"Assigned To":"Azuka Nnadi","Status":"Faulty","Useful Life Years":4},{"SharePoint ID":59,"Asset ID":"FUES-BS2-QAC-0059","Asset Category":"Computer","Device Type":"Desktop","Brand":"Dell","Model Description":"Dell Optiplex SSFF Desktop with Small Form Factor, Core i5, 8GB Ram, 512SSD, with Keyboard and Mouse","Serial Number":"68QMNR2","Location":"Base 2","Location Code":"BS2","Department":"QA/QC","Dept Code":"QAC","Asset Number":59,"Assigned To":"Azuka Nnadi","User Role":"QAQC","Status":"Functional","Purchase Date":"2025-11-17","Useful Life Years":4,"Notes":"BRAND NEW (Bought on the 17th of November 2025)"},{"SharePoint ID":60,"Asset ID":"FUES-BS2-LOG-0060","Asset Category":"Computer","Device Type":"Desktop","Brand":"HP","Model Description":"HP 500B Microtower","Serial Number":"TRF124501Y","Location":"Base 2","Location Code":"BS2","Department":"Logistics","Dept Code":"LOG","Asset Number":60,"Assigned To":"Imoh Ekanem","Status":"Functional","Useful Life Years":4},{"SharePoint ID":61,"Asset ID":"FUES-BS2-LOG-0061","Asset Category":"Computer","Device Type":"Desktop","Brand":"HP","Model Description":"HP 500B Microtower","Serial Number":"TRF12451UR","Location":"Base 2","Location Code":"BS2","Department":"Logistics","Dept Code":"LOG","Asset Number":61,"Assigned To":"Kelly Clinton","User Role":"Logistics Assistant","Status":"Functional","Useful Life Years":4},{"SharePoint ID":62,"Asset ID":"FUES-BS2-STR-0062","Asset Category":"Computer","Device Type":"Desktop","Brand":"Dell","Model Description":"Dell Optiplex SSFF Desktop with Small Form Factor, Core i5, 8GB Ram, 512SSD, with Keyboard and Mouse","Serial Number":"23CP9R2","Location":"Base 2","Location Code":"BS2","Department":"Store","Dept Code":"STR","Asset Number":62,"Assigned To":"Peter Ibor","Status":"Functional","Purchase Date":"2025-08-29","Useful Life Years":4,"Notes":"Newly Purchased 29th of August 2025"},{"SharePoint ID":63,"Asset ID":"FUES-BS2-STR-0063","Asset Category":"Computer","Device Type":"Desktop","Brand":"Dell","Model Description":"Dell Optiplex 7070 8gb Ram, 256 SSD, 22 inches screen Desktop Computer","Serial Number":"DYW8N23","Location":"Base 2","Location Code":"BS2","Department":"Store","Dept Code":"STR","Asset Number":63,"Assigned To":"Georgewill Nduaka","User Role":"Asst Store 2","Status":"Functional","Purchase Date":"2026-04-13","Useful Life Years":4,"Notes":"purchased on the 13/04/2026"},{"SharePoint ID":64,"Asset ID":"FUES-BS2-MNT-0064","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 15-dw1000","Serial Number":"CND8271X88","Location":"Base 2","Location Code":"BS2","Department":"Maintenance","Dept Code":"MNT","Asset Number":64,"Assigned To":"Ikechi Ogbonna","Status":"Functional","Useful Life Years":4},{"SharePoint ID":65,"Asset ID":"FUES-BS2-MNT-0065","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP Laptop 15-16gb, 512SSD, 13th Gen, Windows 11","Serial Number":"1H853950N9","Location":"Base 2","Location Code":"BS2","Department":"Maintenance","Dept Code":"MNT","Asset Number":65,"Assigned To":"Mr Godwin Pwajok","User Role":"Maintenance superintendent","Status":"Functional","Purchase Date":"2026-01-29","Useful Life Years":4,"Assignment History":"The Laptop was handed over to ICT with Mouse on the 22/9/2026 upon his resignation in good condition","Notes":"Brand New 29/01/2026"},{"SharePoint ID":66,"Asset ID":"FUES-BS2-MNT-0066","Asset Category":"Computer","Device Type":"Desktop","Brand":"HP","Model Description":"HP 500B Microtower","Serial Number":"TRF1234XS5","Location":"Base 2","Location Code":"BS2","Department":"Maintenance","Dept Code":"MNT","Asset Number":66,"Assigned To":"Chizi Clinton Ejionwu","Status":"Faulty","Useful Life Years":4,"Notes":"The Desktop is currently faulty 22/10/2026"},{"SharePoint ID":67,"Asset ID":"FUES-BS2-MNT-0067","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 650","Serial Number":"5CB23323PX","Location":"Base 2","Location Code":"BS2","Department":"Maintenance","Dept Code":"MNT","Asset Number":67,"Assigned To":"Chizi Clinton Ejionwu","Status":"Functional","Useful Life Years":4,"Assignment History":"This has been reassigned to Chizzy 23/10/2026","Notes":"This will be used as a spare Laptop"},{"SharePoint ID":68,"Asset ID":"FUES-BS2-PRO-0068","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 240 G10","Serial Number":"5CG4495TNH","Location":"Base 2","Location Code":"BS2","Department":"Procurement","Dept Code":"PRO","Asset Number":68,"Assigned To":"Nyebuchi Amadi","Status":"Faulty","Useful Life Years":4},{"SharePoint ID":69,"Asset ID":"FUES-BS2-OPR-0069","Asset Category":"Computer","Device Type":"Desktop","Brand":"Dell","Model Description":"Dell Optiplex SSFF Desktop with Small Form Factor, Core i5, 8GB Ram, 512SSD, with Keyboard and Mouse","Serial Number":"9T4P9R2","Location":"Base 2","Location Code":"BS2","Department":"Operations","Dept Code":"OPR","Asset Number":69,"Assigned To":"Christopher Itua","User Role":"Process Supervisor","Status":"Functional","Useful Life Years":4,"Notes":"Purchased in the month"},{"SharePoint ID":70,"Asset ID":"FUES-BS2-QAC-0070","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 650","Serial Number":"SCB23323DC","Location":"Base 2","Location Code":"BS2","Department":"QA/QC","Dept Code":"QAC","Asset Number":70,"Assigned To":"Bright Amadi","Status":"Faulty","Useful Life Years":4},{"SharePoint ID":71,"Asset ID":"FUES-BS2-ICT-0071","Asset Category":"Computer","Device Type":"Desktop","Brand":"HP","Model Description":"HP 280 Pro G2","Serial Number":"4CV6263JMK","Location":"Base 2","Location Code":"BS2","Department":"ICT","Dept Code":"ICT","Asset Number":71,"Assigned To":"Unassigned","Status":"Faulty","Useful Life Years":4},{"SharePoint ID":72,"Asset ID":"FUES-BS2-ICT-0072","Asset Category":"Computer","Device Type":"Desktop","Brand":"HP","Model Description":"HP 600B Microtower","Serial Number":"TRF32207NL","Location":"Base 2","Location Code":"BS2","Department":"ICT","Dept Code":"ICT","Asset Number":72,"Assigned To":"Unassigned","Status":"Faulty","Useful Life Years":4},{"SharePoint ID":73,"Asset ID":"FUES-BS2-PRO-0073","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 15 , 12 GEN, 8GB RAN, 512SSD","Serial Number":"5CD43917QT","Location":"Base 2","Location Code":"BS2","Department":"Procurement","Dept Code":"PRO","Asset Number":73,"Assigned To":"Nyebuchi Amadi","User Role":"Procurement Officer","Status":"Functional","Useful Life Years":4},{"SharePoint ID":74,"Asset ID":"FUES-BS2-ICT-0074","Asset Category":"Printer & Scanner","Device Type":"Printer","Brand":"HP","Model Description":"HP LaserJet Pro 400 M401dw","Serial Number":"VNH5X07051","Location":"Base 2","Location Code":"BS2","Department":"ICT","Dept Code":"ICT","Asset Number":74,"Assigned To":"Shared - All Staff","Status":"Inactive","Useful Life Years":5},{"SharePoint ID":75,"Asset ID":"FUES-BS2-ICT-0075","Asset Category":"Printer & Scanner","Device Type":"Printer","Brand":"HP","Model Description":"HP Color LaserJet Pro M254nw","Serial Number":"VNC4612391","Location":"Base 2","Location Code":"BS2","Department":"ICT","Dept Code":"ICT","Asset Number":75,"Assigned To":"Shared - All Staff","Status":"Inactive","Useful Life Years":5},{"SharePoint ID":76,"Asset ID":"FUES-BS2-ICT-0076","Asset Category":"Printer & Scanner","Device Type":"Printer/Copier","Brand":"Sharp","Model Description":"Sharp AR6020v","Location":"Base 2","Location Code":"BS2","Department":"ICT","Dept Code":"ICT","Asset Number":76,"Assigned To":"Shared - All Staff","Status":"Functional","Useful Life Years":5},{"SharePoint ID":77,"Asset ID":"FUES-BS2-ICT-0077","Asset Category":"Printer & Scanner","Device Type":"Scanner","Brand":"Canon","Model Description":"CanoScan Lide 300","Location":"Base 2","Location Code":"BS2","Department":"ICT","Dept Code":"ICT","Asset Number":77,"Assigned To":"Shared - All Staff","Status":"Functional","Useful Life Years":5},{"SharePoint ID":78,"Asset ID":"FUES-BS2-ICT-0078","Asset Category":"Printer & Scanner","Device Type":"Printer/Scanner/Copier","Brand":"HP","Model Description":"HP Laser MFP 137fnw","Location":"Base 2","Location Code":"BS2","Department":"ICT","Dept Code":"ICT","Asset Number":78,"Assigned To":"Shared - All Staff","Status":"Functional","Useful Life Years":5},{"SharePoint ID":79,"Asset ID":"FUES-BS2-ICT-0079","Asset Category":"Network","Device Type":"Internet Router","Brand":"ZTE","Model Description":"ZTE MF253","Serial Number":"AI290EA4SWTDXNAFAMZ","Location":"Base 2","Location Code":"BS2","Department":"ICT","Dept Code":"ICT","Asset Number":79,"Assigned To":"Shared - Site","Status":"Functional","Useful Life Years":5},{"SharePoint ID":80,"Asset ID":"FUES-BS2-ICT-0080","Asset Category":"Biometric & Access","Device Type":"Time Attendance Device","Brand":"ZKTeco","Model Description":"ZKTeco K40 Pro","Location":"Base 2","Location Code":"BS2","Department":"ICT","Dept Code":"ICT","Asset Number":80,"Assigned To":"Shared - Site","Status":"Functional","Useful Life Years":5},{"SharePoint ID":81,"Asset ID":"FUES-ONN-MNT-0081","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 250 G8","Serial Number":"CND1524LQZ","Location":"Onne","Location Code":"ONN","Department":"Maintenance","Dept Code":"MNT","Asset Number":81,"Assigned To":"Dumlee Nneewii","User Role":"Maintenance Lead","Status":"Functional","Useful Life Years":4},{"SharePoint ID":82,"Asset ID":"FUES-ONN-OPR-0082","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 15","Serial Number":"1H84262XL4","Location":"Onne","Location Code":"ONN","Department":"Operations","Dept Code":"OPR","Asset Number":82,"Assigned To":"David Christopher","User Role":"Operations Manager","Status":"Functional","Useful Life Years":4,"Notes":"This laptop has been reassigned to Mr Usman Shiabu, Finance Reporting 15/9/2026"},{"SharePoint ID":83,"Asset ID":"FUES-ONN-MNT-0083","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 250 G8","Serial Number":"CND1145XCB","Location":"Onne","Location Code":"ONN","Department":"Maintenance","Dept Code":"MNT","Asset Number":83,"Assigned To":"Daniel Odono","User Role":"Machine Shop Lead","Status":"Functional","Useful Life Years":4,"Assignment History":"It has been reassigned to keka timothy 5/10/2026","Notes":"This Laptop is currently in GRA"},{"SharePoint ID":84,"Asset ID":"FUES-ONN-QAC-0084","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 240 G10","Serial Number":"5CG4166DPX","Location":"Onne","Location Code":"ONN","Department":"QA/QC","Dept Code":"QAC","Asset Number":84,"Assigned To":"Elshi Albert","Status":"Functional","Useful Life Years":4,"Notes":"This laptop has been reassigned to Mr Josepeh Akanni, Tax Compliance officer 15/9/2026"},{"SharePoint ID":85,"Asset ID":"FUES-ONN-FAC-0085","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 250 G9 Notebook PC","Location":"Onne","Location Code":"ONN","Department":"Facility","Dept Code":"FAC","Asset Number":85,"Assigned To":"Ifeanyi Osaele","User Role":"Facility Manager","Status":"Functional","Useful Life Years":4,"Notes":"This Laptop is currently in GRA"},{"SharePoint ID":86,"Asset ID":"FUES-ONN-PRO-0086","Asset Category":"Computer","Device Type":"Desktop","Brand":"Dell","Model Description":"Dell OptiPlex 3050 Micro","Serial Number":"4S2P9R2","Location":"Onne","Location Code":"ONN","Department":"Procurement","Dept Code":"PRO","Asset Number":86,"Assigned To":"Idongesit Aniekan G.","User Role":"Procurement/Admin Officer","Status":"Functional","Useful Life Years":4},{"SharePoint ID":87,"Asset ID":"FUES-ONN-ICT-0087","Asset Category":"Printer & Scanner","Device Type":"Printer/Scanner/Copier","Brand":"HP","Model Description":"HP Laser MFP 137fnw","Serial Number":"CNB1R8G4P4","Location":"Onne","Location Code":"ONN","Department":"ICT","Dept Code":"ICT","Asset Number":87,"Assigned To":"Shared - All Staff","Status":"Functional","Useful Life Years":5},{"SharePoint ID":88,"Asset ID":"FUES-ONN-ICT-0088","Asset Category":"Network","Device Type":"Internet Router","Brand":"ZLT","Model Description":"ZLT S50","Serial Number":"S50862624052202193","Location":"Onne","Location Code":"ONN","Department":"ICT","Dept Code":"ICT","Asset Number":88,"Assigned To":"Shared - Site","Status":"Functional","Useful Life Years":5},{"SharePoint ID":89,"Asset ID":"FUES-ONN-ICT-0089","Asset Category":"Biometric & Access","Device Type":"Time Attendance Device","Brand":"ZKTeco","Model Description":"ZKTeco K40 Pro","Location":"Onne","Location Code":"ONN","Department":"ICT","Dept Code":"ICT","Asset Number":89,"Assigned To":"Shared - Site","Status":"Functional","Useful Life Years":5},{"SharePoint ID":90,"Asset ID":"FUES-ONN-ICT-0090","Asset Category":"CCTV Camera","Device Type":"Solar PTZ Camera (4G)","Brand":"C-Trak","Model Description":"C-Trak Dual Lens Solar PTZ Camera [Model: SD320-4G-8MP]","Serial Number":"SD3203232503011846","Location":"Onne","Site or Area":"Generator Area 1","Location Code":"ONN","Department":"ICT","Dept Code":"ICT","Asset Number":90,"Assigned To":"Shared - Security/CCTV","Status":"Functional","Purchase Date":"2026-08-21","Useful Life Years":5,"Notes":"Memory card 128GB. Status not stated in source; verify"},{"SharePoint ID":91,"Asset ID":"FUES-ONN-ICT-0091","Asset Category":"CCTV Camera","Device Type":"Solar PTZ Camera (4G)","Brand":"C-Trak","Model Description":"C-Trak Dual Lens Solar PTZ Camera [Model: SD320-4G-8MP]","Serial Number":"SD3203232502281312","Location":"Onne","Site or Area":"Threading Floor Back View","Location Code":"ONN","Department":"ICT","Dept Code":"ICT","Asset Number":91,"Assigned To":"Shared - Security/CCTV","Status":"Functional","Purchase Date":"2026-08-21","Useful Life Years":5,"Notes":"Memory card 128GB. Status not stated in source; verify"},{"SharePoint ID":92,"Asset ID":"FUES-ONN-ICT-0092","Asset Category":"CCTV Camera","Device Type":"Solar PTZ Camera (4G)","Brand":"C-Trak","Model Description":"C-Trak Dual Lens Solar PTZ Camera [Model: SD320-4G-8MP]","Serial Number":"SD3203232502281741","Location":"Onne","Site or Area":"Generator Area 2","Location Code":"ONN","Department":"ICT","Dept Code":"ICT","Asset Number":92,"Assigned To":"Shared - Security/CCTV","Status":"Functional","Purchase Date":"2026-08-21","Useful Life Years":5,"Notes":"Memory card 128GB. Status not stated in source; verify"},{"SharePoint ID":93,"Asset ID":"FUES-ONN-ICT-0093","Asset Category":"CCTV Camera","Device Type":"Solar PTZ Camera (4G)","Brand":"C-Trak","Model Description":"C-Trak Dual Lens Solar PTZ Camera [Model: SD320-4G-8MP]","Serial Number":"SD3203232502281694","Location":"Onne","Site or Area":"Rework Bay 2","Location Code":"ONN","Department":"ICT","Dept Code":"ICT","Asset Number":93,"Assigned To":"Shared - Security/CCTV","Status":"Functional","Purchase Date":"2026-08-21","Useful Life Years":5,"Notes":"Memory card 128GB. Status not stated in source; verify"},{"SharePoint ID":94,"Asset ID":"FUES-ONN-ICT-0094","Asset Category":"Display & AV","Device Type":"Smart TV","Brand":"Hisense","Model Description":"Hisense Smart TV 65A6Q","Serial Number":"3TE6572611060172YA70502","Location":"Onne","Location Code":"ONN","Department":"ICT","Dept Code":"ICT","Asset Number":94,"Assigned To":"Shared - Site","Status":"Functional","Purchase Date":"2026-09-16","Useful Life Years":6,"Notes":"Status not stated in source; verify"},{"SharePoint ID":95,"Asset ID":"FUES-LOS-HRA-0095","Asset Category":"Computer","Device Type":"Laptop/Desktop (TBC)","Location":"Lagos","Location Code":"LOS","Department":"HR/Admin","Dept Code":"HRA","Asset Number":95,"Assigned To":"Chineyere","User Role":"GHR","Status":"Functional","Useful Life Years":4,"Notes":"Device make, model and serial to be captured"},{"SharePoint ID":96,"Asset ID":"FUES-LOS-ICT-0096","Asset Category":"Computer","Device Type":"Laptop/Desktop (TBC)","Location":"Lagos","Location Code":"LOS","Department":"ICT","Dept Code":"ICT","Asset Number":96,"Assigned To":"Kenneth","User Role":"ICT Lead","Status":"Functional","Useful Life Years":4,"Notes":"Device make, model and serial to be captured"},{"SharePoint ID":97,"Asset ID":"FUES-LOS-HRA-0097","Asset Category":"Computer","Device Type":"Laptop/Desktop (TBC)","Location":"Lagos","Location Code":"LOS","Department":"HR/Admin","Dept Code":"HRA","Asset Number":97,"Assigned To":"Priscillia","User Role":"Admin Officer","Status":"To be verified","Useful Life Years":4,"Notes":"Device make, model and serial to be captured"},{"SharePoint ID":98,"Asset ID":"FUES-FLD-OPR-0098","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 250 G8 Notebook PC","Serial Number":"CND1145NLP","Location":"Field","Location Code":"FLD","Department":"Operations","Dept Code":"OPR","Asset Number":98,"Assigned To":"Douye Williams","Status":"Functional","Useful Life Years":4},{"SharePoint ID":99,"Asset ID":"FUES-FLD-OPR-0099","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 250 G8 Notebook PC","Serial Number":"CND1145NNO","Location":"Field","Site or Area":"MP4 Rig","Location Code":"FLD","Department":"Operations","Dept Code":"OPR","Asset Number":99,"Assigned To":"Omari Oworodo","Status":"Functional","Useful Life Years":4},{"SharePoint ID":100,"Asset ID":"FUES-FLD-OPR-0100","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 250 G8 Notebook PC","Serial Number":"CND1145MYS","Location":"Field","Site or Area":"SDS","Location Code":"FLD","Department":"Operations","Dept Code":"OPR","Asset Number":100,"Assigned To":"Field Personnel","Status":"Functional","Useful Life Years":4},{"SharePoint ID":101,"Asset ID":"FUES-FLD-OPR-0101","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 250 G9 Notebook PC","Serial Number":"CND4161VS6","Location":"Field","Site or Area":"Python 203","Location Code":"FLD","Department":"Operations","Dept Code":"OPR","Asset Number":101,"Assigned To":"Field Personnel","Status":"Functional","Useful Life Years":4},{"SharePoint ID":102,"Asset ID":"FUES-FLD-OPR-0102","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 250 G9 Notebook PC","Serial Number":"CND4161VVR","Location":"Field","Site or Area":"Python 204","Location Code":"FLD","Department":"Operations","Dept Code":"OPR","Asset Number":102,"Assigned To":"Field Personnel","Status":"Functional","Useful Life Years":4,"Notes":"The Laptop was reassigned to Seplat Operations Project 12/11/2026"},{"SharePoint ID":103,"Asset ID":"FUES-FLD-OPR-0103","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 240 G9 Notebook PC","Serial Number":"5CG3520PSQ","Location":"Field","Site or Area":"Hi-Long 7","Location Code":"FLD","Department":"Operations","Dept Code":"OPR","Asset Number":103,"Assigned To":"Field Personnel","Status":"Functional","Useful Life Years":4},{"SharePoint ID":104,"Asset ID":"FUES-FLD-OPR-0104","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP Elitebook 840 G11, A26RMEA Notebook","Serial Number":"5CG510382Y","Location":"Field","Location Code":"FLD","Department":"Operations","Dept Code":"OPR","Asset Number":104,"Assigned To":"BLOWER SOFTWARE LAPTOP","Status":"Functional","Purchase Date":"2026-02-19","Useful Life Years":4,"Notes":"Purchased on the 19-02-2026"},{"SharePoint ID":105,"Asset ID":"FUES-FLD-OPR-0105","Asset Category":"Computer","Device Type":"Laptop","Brand":"HP","Model Description":"HP 15","Serial Number":"CND12079PQ","Location":"Field","Site or Area":"Westhigh Jetty","Location Code":"FLD","Department":"Operations","Dept Code":"OPR","Asset Number":105,"Assigned To":"Andrew Etito","Status":"Functional","Useful Life Years":4},{"SharePoint ID":106,"Asset ID":"FUES-FLD-ICT-0106","Asset Category":"Network","Device Type":"Internet Router","Brand":"Starlink","Model Description":"Starlink Flat High Performance","Serial Number":"KITP00436741","Location":"Field","Site or Area":"Python 203","Location Code":"FLD","Department":"ICT","Dept Code":"ICT","Asset Number":106,"Assigned To":"Shared - Python 203 crew","Status":"Functional","Useful Life Years":5,"Legacy Asset Code":"FUES-FLD-ICT-004"},{"SharePoint ID":107,"Asset ID":"FUES-FLD-ICT-0107","Asset Category":"Network","Device Type":"Network Router","Brand":"MikroTik","Model Description":"Mikrotik Router RB951 Series","Serial Number":"HEKE0AV5CS58/r3","Location":"Field","Site or Area":"Python 203","Location Code":"FLD","Department":"ICT","Dept Code":"ICT","Asset Number":107,"Assigned To":"Shared - Python 203 crew","Status":"Functional","Useful Life Years":5,"Legacy Asset Code":"FUES-FLD-ICT-003"},{"SharePoint ID":108,"Asset ID":"FUES-FLD-ICT-0108","Asset Category":"Power","Device Type":"Power Adapter","Brand":"Starlink","Model Description":"Starlink Flat High Performance Power Adapter","Serial Number":"KITP00436741","Location":"Field","Site or Area":"Python 203","Location Code":"FLD","Department":"ICT","Dept Code":"ICT","Asset Number":108,"Assigned To":"Shared - Python 203 crew","Status":"Functional","Useful Life Years":3,"Notes":"Shares kit number KITP00436741 with the Starlink router","Legacy Asset Code":"FUES-FLD-ICT-005"},{"SharePoint ID":109,"Asset ID":"FUES-FLD-ICT-0109","Asset Category":"Power","Device Type":"1.5KVA UPS","Brand":"Bluegate","Model Description":"BLUEGATE","Location":"Field","Site or Area":"Python 203","Location Code":"FLD","Department":"ICT","Dept Code":"ICT","Asset Number":109,"Assigned To":"Shared - Python 203 crew","Status":"Functional","Useful Life Years":3,"Legacy Asset Code":"FUES-FLD-ICT-001"},{"SharePoint ID":110,"Asset ID":"FUES-FLD-ICT-0110","Asset Category":"Power","Device Type":"Power Extension","Brand":"Electric House","Model Description":"Electric House EHUK9988","Location":"Field","Site or Area":"Python 203","Location Code":"FLD","Department":"ICT","Dept Code":"ICT","Asset Number":110,"Assigned To":"Shared - Python 203 crew","Status":"Functional","Useful Life Years":3,"Legacy Asset Code":"FUES-FLD-ICT-002"},{"SharePoint ID":111,"Asset ID":"FUES-FLD-ICT-0111","Asset Category":"Accessory","Device Type":"Starlink Wedge Mount","Brand":"Starlink","Model Description":"Wedge Mount for Starlink","Location":"Field","Site or Area":"Python 203","Location Code":"FLD","Department":"ICT","Dept Code":"ICT","Asset Number":111,"Assigned To":"Shared - Python 203 crew","Status":"Functional","Useful Life Years":5,"Legacy Asset Code":"FUES-FLD-ICT-001"}];
+/* ==================================================================== */
+
+const $ = (s, el=document) => el.querySelector(s);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const I = {
+  edit:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>',
+  print:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>',
+  share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>',
+  id:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="12" r="2.5"/><path d="M14 10h5M14 14h4"/></svg>',
+  user:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>',
+  pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+  tag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>',
+  team:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg>',
+  cash:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg>',
+  wrench:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8-1.3-1.3a4 4 0 0 0-5-5L14 2l.7 4.3Z"/><path d="m3 21 6-6"/></svg>',
+  doc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>',
+  app:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg>',
+  list:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>',
+  globe:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></svg>',
+  lock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>',
+  search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>',
+  left:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>',
+  right:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>'
+};
+
+/* ---------- formatting ---------- */
+const MONTHS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const toDate = s => { if(!s) return null; const [y,m,d]=String(s).slice(0,10).split("-").map(Number); return y? new Date(y,m-1,d): null; };
+const fDate = s => { const d=toDate(s); return d? `${String(d.getDate()).padStart(2,"0")} ${MONTHS[d.getMonth()]} ${d.getFullYear()}` : ""; };
+const fNGN = n => (n===undefined||n===null||n==="")? "" : "₦" + Number(n).toLocaleString("en-NG",{maximumFractionDigits:0});
+const statusClass = s => ({Functional:"s-ok",Faulty:"s-bad","To be verified":"s-warn",Inactive:"s-off",Decommissioned:"s-off",Disposed:"s-off","Under repair":"s-warn"}[s]||"s-off");
+
+/* ---------- calculated fields (same rules as the Excel register) ---------- */
+function calc(a){
+  const today=new Date(); today.setHours(0,0,0,0);
+  const pd=toDate(a["Purchase Date"]), life=Number(a["Useful Life Years"])||0, cost=Number(a["Purchase Cost NGN"])||0;
+  const c={};
+  c.age = pd? (Math.round((today-pd)/864e5/365.25*10)/10)+" yrs" : "";
+  let eol=null; if(pd&&life){ eol=new Date(pd); eol.setMonth(eol.getMonth()+life*12); c.eol=fDate(eol.toISOString().slice(0,10)); } else c.eol="";
+  c.nbv = (pd&&life&&cost)? fNGN(Math.round(cost*Math.max(0,1-(today-pd)/864e5/365.25/life))) : "";
+  const st=a.Status;
+  c.life = (st==="Decommissioned"||st==="Disposed")? "Retired" : !pd? "Purchase date needed" : today>=eol? "Due for replacement" : (eol-today)/864e5<=180? "Replace within 6 months" : "Within service life";
+  const we=toDate(a["Warranty Expiry"]);
+  c.warranty = !we? "Not recorded" : we>=today? "Under warranty" : "Expired";
+  const reps=["First","Second","Third","Latest"].map(k=>({k,date:a[k+" Repair Date"],det:a[k+" Repair Details"],cost:a[k+" Repair Cost NGN"]}));
+  c.reps=reps;
+  const dated=reps.filter(r=>r.date);
+  c.count=dated.length;
+  c.total=reps.reduce((s,r)=>s+(Number(r.cost)||0),0);
+  c.last = dated.length? dated.map(r=>r.date).sort().pop() : "";
+  c.flag = c.count>=3? "Review for replacement" : (cost && c.total/cost>=.5)? "Repair cost high" : st==="Faulty"? "Repair needed" : "OK";
+  return c;
+}
+
+/* ---------- routing ---------- */
+const params=new URLSearchParams(location.search);
+const want=(params.get("id")||params.get("asset")||location.hash.replace(/^#/,"")||"").trim().toUpperCase();
+const spId=params.get("ID")||params.get("sp");
+let asset=null;
+if(want) asset=ASSETS.find(a=>a["Asset ID"].toUpperCase()===want);
+else if(spId) asset=ASSETS.find(a=>String(a["SharePoint ID"])===String(spId));
+const selfLink = a => location.origin + location.pathname + "?id=" + encodeURIComponent(a["Asset ID"]);
+
+$("#stamp").textContent = "Record data as of " + fDate(CONFIG.dataAsOf) + ". Edits are made in the live SharePoint register.";
+
+if(asset) renderAsset(asset); else if(want||spId) renderNotFound(want||spId); else renderDirectory();
+
+/* ---------- asset view ---------- */
+function field(label, val, opt={}){
+  const v = (val===undefined||val===null||val==="")? "" : val;
+  return `<div class="f${opt.calc?" calc":""}${opt.wide?" wide":""}"><label>${esc(label)}</label><div class="${v===""?"empty":""}${opt.mono?" mono":""}">${v===""?"Not recorded":(opt.html?v:esc(v))}</div></div>`;
+}
+function panel(n, icon, title, sub, body){
+  return `<section class="pane" data-step="${n}"><div class="panel"><div class="panel-h"><div class="ic">${I[icon]}</div><div><h2>${title}</h2><p>${sub}</p></div><span class="k">${n} / 5</span></div>${body}</div></section>`;
+}
+function renderAsset(a){
+  document.title = a["Asset ID"] + " · Frigate Asset Record";
+  const c=calc(a), sp=a["SharePoint ID"];
+  const title=[a.Brand,a["Model Description"]&&a["Model Description"]!==a.Brand? a["Model Description"].replace(new RegExp("^"+(a.Brand||"")+"\\s*","i"),""):""].filter(Boolean).join(" ")||a["Device Type"];
+  const lifeCls = {"Within service life":"s-ok","Retired":"s-off","Purchase date needed":"s-warn","Due for replacement":"s-bad","Replace within 6 months":"s-warn"}[c.life];
+  const flagCls = c.flag==="OK"?"s-ok":c.flag==="Repair needed"||c.flag==="Review for replacement"?"s-bad":"s-warn";
+
+  $("#topActions").innerHTML = `<div style="display:flex;gap:8px">
+    <button class="btn btn-ghost icon-btn" id="shareBtn" title="Share or copy link" aria-label="Share">${I.share}</button>
+    <button class="btn btn-ghost icon-btn" onclick="print()" title="Print record" aria-label="Print">${I.print}</button>
+    <button class="btn btn-primary edit" id="editBtn">${I.edit}<span class="btn-label">Edit record</span></button></div>`;
+
+  const STEPS=[["Identification","What the asset is"],["Ownership","Where it is and who holds it"],["Purchase & lifecycle","Cost, warranty and service life"],["Repair history","First to latest repairs"],["Records & links","Notes, audit and QR"]];
+
+  const repairs = c.reps.map((r,i)=>{
+    const has = r.date||r.det||r.cost;
+    return `<div class="tl-i${has?"":" none"}"><div class="dot">${i<3?i+1:"L"}</div><div><h4>${r.k} repair${r.date?" · "+fDate(r.date):""}</h4><p>${has? esc(r.det||"No details recorded"):"No repair recorded"}</p></div><div class="c">${r.cost?fNGN(r.cost):"—"}</div></div>`;
+  }).join("");
+
+  const app = CONFIG.powerApp+sp, spv=CONFIG.spView+sp;
+  $("#app").innerHTML = `
+  <section class="hero"><div class="wrap">
+    <div class="eyebrow"><span>${esc(a["Asset Category"])}</span><span>·</span><span>${esc(a["Device Type"])}</span></div>
+    <div class="aid">${esc(a["Asset ID"])}</div>
+    <div class="model">${esc(title)}</div>
+    <div class="chips">
+      <span class="pill ${statusClass(a.Status)}">${esc(a.Status||"Unknown")}</span>
+      <span class="chip">${I.pin}${esc(a.Location)}${a["Site or Area"]?" · "+esc(a["Site or Area"]):""}</span>
+      <span class="chip">${I.team}${esc(a.Department)}</span>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><b>Assigned to</b><span>${esc(a["Assigned To"]||"Unassigned")}</span></div>
+      <div class="kpi"><b>Serial number</b><span style="font-family:var(--mono)">${esc(a["Serial Number"]||"—")}</span></div>
+      <div class="kpi"><b>Lifecycle</b><span>${esc(c.life)}</span></div>
+      <div class="kpi"><b>Repairs</b><span>${c.count} ${c.count===1?"repair":"repairs"}${c.total?" · "+fNGN(c.total):""}</span></div>
+    </div>
+  </div></section>
+  <main class="main"><div class="wrap" id="body">
+    <div class="bar">
+      <div class="seg" role="group" aria-label="View mode"><button id="mStep" aria-pressed="true">Step by step</button><button id="mFull" aria-pressed="false">Full record</button></div>
+      <span class="sp"></span><span class="note">Read-only view · tap <b>Edit record</b> to change it</span>
+    </div>
+    <nav class="steps" id="steps">${STEPS.map((s,i)=>`<button class="step" data-go="${i+1}"><span class="n">${i+1}</span><span class="tx"><span class="t">${s[0]}</span><span class="s">${s[1]}</span></span></button>`).join("")}</nav>
+    <div class="progress"><i id="prog"></i></div>
+    <div id="panes">
+    ${panel(1,"id","Identification","What the asset is",`<div class="grid">
+      ${field("Asset ID",a["Asset ID"],{mono:1})}${field("Asset category",a["Asset Category"])}${field("Device type",a["Device Type"])}
+      ${field("Brand",a.Brand)}${field("Model description",a["Model Description"])}${field("Serial number",a["Serial Number"],{mono:1})}
+      ${field("Asset number",String(a["Asset Number"]).padStart(4,"0"),{mono:1})}${field("Legacy asset code",a["Legacy Asset Code"],{mono:1})}${field("SharePoint ID",sp,{mono:1})}
+    </div>`)}
+    ${panel(2,"user","Ownership","Where it is and who holds it",`<div class="grid">
+      ${field("Location",a.Location)}${field("Site or area",a["Site or Area"])}${field("Location code",a["Location Code"],{mono:1})}
+      ${field("Department",a.Department)}${field("Department code",a["Dept Code"],{mono:1})}${field("Status",`<span class="pill ${statusClass(a.Status)}">${esc(a.Status)}</span>`,{html:1})}
+      ${field("Assigned to",a["Assigned To"])}${field("User role",a["User Role"])}${field("Assignment history",a["Assignment History"])}
+    </div>`)}
+    ${panel(3,"cash","Purchase & lifecycle","Cost, warranty and service life",`<div class="grid">
+      ${field("Purchase date",fDate(a["Purchase Date"]))}${field("Purchase cost",fNGN(a["Purchase Cost NGN"]))}${field("Supplier",a.Supplier)}
+      ${field("Warranty expiry",fDate(a["Warranty Expiry"]))}${field("Warranty status",c.warranty,{calc:1})}${field("Useful life",a["Useful Life Years"]?a["Useful Life Years"]+" years":"")}
+      ${field("Asset age",c.age,{calc:1})}${field("End of life date",c.eol,{calc:1})}${field("Net book value",c.nbv,{calc:1})}
+      ${field("Lifecycle status",`<span class="pill ${lifeCls}">${esc(c.life)}</span>`,{calc:1,html:1,wide:1})}
+    </div>`)}
+    ${panel(4,"wrench","Repair history","First to latest repair dates",`<div class="tl">${repairs}</div>
+      <div class="sum"><div><b>Repair count</b><span>${c.count}</span></div><div><b>Total repair cost</b><span>${c.total?fNGN(c.total):"₦0"}</span></div><div><b>Maintenance</b><span class="pill ${flagCls}" style="margin-top:4px">${esc(c.flag)}</span></div></div>`)}
+    ${panel(5,"doc","Records & links","Notes, audit trail and QR code",`<div class="grid">
+      ${field("Notes",a.Notes,{wide:1})}
+      ${field("Last verified",fDate(a["Last Verified Date"]))}${field("Verified by",a["Verified By"])}${field("Last repair",fDate(c.last),{calc:1})}
+    </div>
+    <div class="links">
+      <a class="lnk" href="${esc(app)}" target="_blank" rel="noopener"><span class="ic" style="background:var(--blue)">${I.app}</span><span><b>Power App form</b><small>Staff sign-in</small></span></a>
+      <a class="lnk" href="${esc(spv)}" target="_blank" rel="noopener"><span class="ic" style="background:#0E1116">${I.list}</span><span><b>SharePoint list item</b><small>Staff sign-in</small></span></a>
+      <a class="lnk" href="${esc(selfLink(a))}"><span class="ic" style="background:var(--orange)">${I.globe}</span><span><b>This view page</b><small>Open to anyone</small></span></a>
+    </div>
+    <div class="qrbox"><div class="qr" id="qr"></div><p>Scan to open this record on any phone.<br><code>${esc(selfLink(a))}</code></p></div>`)}
+    </div>
+  </div></main>
+  <div class="nav"><div class="wrap">
+    <button class="btn btn-ghost" id="prev">${I.left}<span>Back</span></button>
+    <span class="pos" id="pos"></span>
+    <button class="btn btn-blue" id="next"><span>Next</span>${I.right}</button>
+  </div></div>
+  <div class="scrim" id="scrim"><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="eh">
+    <h3 id="eh">Edit ${esc(a["Asset ID"])}</h3>
+    <p>Sign in with your Frigate Microsoft account. Only staff with edit permission on the asset register can save changes.</p>
+    <a class="opt" href="${esc(app)}" target="_blank" rel="noopener"><span class="ic" style="background:var(--blue)">${I.app}</span><span><b>Edit in the Power App</b><small>Guided multistep form, best on phones and tablets</small></span></a>
+    <a class="opt" href="${esc(CONFIG.spEdit+sp)}" target="_blank" rel="noopener"><span class="ic" style="background:#0E1116">${I.list}</span><span><b>Edit in SharePoint</b><small>Full list form, best on a laptop</small></span></a>
+    <div class="lock">${I.lock}<span>This page is read-only for everyone. Changes saved in the app or list update the master register and appear here after the next publish.</span></div>
+    <button class="btn btn-ghost" id="closeSheet" style="width:100%;margin-top:14px">Cancel</button>
+  </div></div>`;
+
+  let step=1, full=false;
+  const body=$("#body"), panes=[...document.querySelectorAll(".pane")], steps=[...document.querySelectorAll(".step")];
+  function go(n){
+    step=Math.min(5,Math.max(1,n));
+    panes.forEach(p=>p.classList.toggle("show",+p.dataset.step===step));
+    steps.forEach((s,i)=>{s.classList.toggle("on",i+1===step);s.classList.toggle("done",i+1<step);});
+    $("#prog").style.width=(step/5*100)+"%";
+    $("#pos").textContent=`Step ${step} of 5`;
+    $("#prev").disabled=step===1; $("#prev").style.opacity=step===1?.4:1;
+    $("#next").innerHTML= step===5? `<span>Full record</span>` : `<span>Next</span>${I.right}`;
+  }
+  function mode(f){
+    full=f; body.classList.toggle("full",f); document.querySelector(".nav").style.display=f?"none":"";
+    $("#steps").style.display=f?"none":""; document.querySelector(".progress").style.display=f?"none":"";
+    $("#mStep").setAttribute("aria-pressed",!f); $("#mFull").setAttribute("aria-pressed",f);
+    if(!f) go(step);
+  }
+  steps.forEach(s=>s.onclick=()=>{go(+s.dataset.go);scrollToBar();});
+  $("#prev").onclick=()=>{go(step-1);scrollToBar();};
+  $("#next").onclick=()=>{ if(step===5){mode(true);} else {go(step+1);scrollToBar();} };
+  $("#mStep").onclick=()=>mode(false); $("#mFull").onclick=()=>mode(true);
+  function scrollToBar(){ const y=$(".bar").getBoundingClientRect().top+scrollY-74; if(scrollY>y) scrollTo({top:y,behavior:"smooth"}); }
+  document.addEventListener("keydown",e=>{ if(full||$("#scrim").classList.contains("open")) return; if(e.key==="ArrowRight") go(step+1); if(e.key==="ArrowLeft") go(step-1); });
+  let sx=null; $("#panes").addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});
+  $("#panes").addEventListener("touchend",e=>{ if(sx===null||full) return; const dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>60) go(step+(dx<0?1:-1)); sx=null; });
+  const scrim=$("#scrim");
+  $("#editBtn").onclick=()=>scrim.classList.add("open");
+  $("#closeSheet").onclick=()=>scrim.classList.remove("open");
+  scrim.onclick=e=>{ if(e.target===scrim) scrim.classList.remove("open"); };
+  document.addEventListener("keydown",e=>{ if(e.key==="Escape") scrim.classList.remove("open"); });
+  $("#shareBtn").onclick=async()=>{
+    const url=selfLink(a);
+    try{ if(navigator.share){ await navigator.share({title:a["Asset ID"],text:"Frigate asset record",url}); return; } }catch(e){ return; }
+    try{ await navigator.clipboard.writeText(url); $("#shareBtn").title="Link copied"; }catch(e){ prompt("Copy this link",url); }
+  };
+  if(params.get("view")==="full") mode(true); else go(1);
+  if(window.QRCode){ new QRCode($("#qr"),{text:selfLink(a),width:256,height:256,colorDark:"#0E1116",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M}); }
+}
+
+/* ---------- not found ---------- */
+function renderNotFound(q){
+  $("#app").innerHTML=`<div class="wrap"><div class="notfound"><h2>Asset not found</h2><p>No asset matches <b>${esc(q)}</b>. It may be new and not yet published.</p><a class="btn btn-blue" href="?">Browse all assets</a></div></div>`;
+}
+
+/* ---------- directory ---------- */
+function renderDirectory(){
+  const locs=["All",...[...new Set(ASSETS.map(a=>a.Location))].sort()];
+  $("#app").innerHTML=`<section class="hero"><div class="wrap">
+    <div class="dir-h"><div class="eyebrow">Frigate Energy Services · ICT</div><h1>Asset Register</h1><p>${ASSETS.length} assets across ${locs.length-1} locations. Scan an asset's QR label or search below.</p></div>
+    <label class="search">${I.search}<input id="q" type="search" placeholder="Search by asset ID, user, serial, model…" autocomplete="off"></label>
+  </div></section>
+  <main class="main" style="padding-bottom:40px"><div class="wrap">
+    <div class="filters" id="filters">${locs.map((l,i)=>`<button data-l="${esc(l)}" aria-pressed="${i===0}">${esc(l)}</button>`).join("")}</div>
+    <div class="count" id="count"></div>
+    <div class="cards" id="cards"></div>
+  </div></main>`;
+  let loc="All";
+  const draw=()=>{
+    const q=$("#q").value.trim().toLowerCase();
+    const list=ASSETS.filter(a=>(loc==="All"||a.Location===loc)&&(!q||Object.values(a).join(" ").toLowerCase().includes(q)));
+    $("#count").textContent=`${list.length} of ${ASSETS.length} assets`;
+    $("#cards").innerHTML=list.map(a=>`<a class="card" href="?id=${encodeURIComponent(a["Asset ID"])}"><div class="id">${esc(a["Asset ID"])}</div><h3>${esc(a["Model Description"]||a["Device Type"])}</h3><p>${esc(a["Assigned To"]||"Unassigned")} · ${esc(a.Department)}</p><div class="row"><small>${esc(a["Device Type"])} · ${esc(a.Location)}</small><span class="pill ${statusClass(a.Status)}">${esc(a.Status)}</span></div></a>`).join("");
+  };
+  $("#q").oninput=draw;
+  $("#filters").onclick=e=>{ const b=e.target.closest("button"); if(!b) return; loc=b.dataset.l; document.querySelectorAll("#filters button").forEach(x=>x.setAttribute("aria-pressed",x===b)); draw(); };
+  draw();
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" onload="(function(){var q=document.getElementById('qr');if(q&&!q.firstChild){new QRCode(q,{text:location.href.split('#')[0],width:256,height:256,colorDark:'#0E1116',colorLight:'#ffffff'});}})()"></script>
+</body>
+</html>
